@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0323/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0323/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0323_000-kf.yaml, hash: 'sha256:4682a749bde8e5e1a41b8e4c1b9b1cafa5736672b917bf13bf2ac3a165eafc88'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0323_000-kf.markers.yaml, hash: 'sha256:55ef7a184d23a29ba261a763da73a97fd308efe42a49ed037e533ccfadcbb0f3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0323_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 30934
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 同治嫖院
+  identifiers:
+    krp: KR4k0323
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0323.xml
+  edition:
+    short: kf
+hash: sha256:46451a0bcd018b9c394f20bfbb767ca0cfe4597897daad7f45c816598daf47b0
