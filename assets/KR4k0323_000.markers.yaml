@@ -11,6 +11,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: ''}
   - {type: line-break, offset: 4, content: '', id: ''}
   - {type: punctuation, offset: 4, content: (, id: ''}
+  - {type: voice, offset: 4, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 6, content: ), id: ''}
   - {type: line-break, offset: 10, content: '', id: ''}
   - {type: page-break, offset: 10, content: '', id: ''}
@@ -11212,4 +11213,4 @@ markers:
   - {type: punctuation, offset: 30934, content: 。, id: ''}
   - {type: paragraph-break, offset: 30934, content: '', id: KR4k0323_kf_000-p.25_end, role: close}
   back: []
-hash: sha256:75a24acfebb45045a883d65cd149323b7230269ec05efc0a21ccbabc3d62fec3
+hash: sha256:3974766900d93b8d2f0b32d2fcc35782e1beabe5c08506f3242c7f35ecaf832c
